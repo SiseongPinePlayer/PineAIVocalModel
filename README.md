@@ -10,6 +10,8 @@ This repository holds the Core ML model and distribution files for the **AI Voca
 
 The model is Meta's [Demucs](https://github.com/facebookresearch/demucs) 4.1.0 pretrained `htdemucs`, converted to Core ML. It separates audio into four sources: **drums, bass, other, vocals**.
 
+> Large files (`*.zip`, `weights/*.bin`) are stored with [Git LFS](https://git-lfs.com). Install Git LFS before cloning (`brew install git-lfs && git lfs install`).
+
 ### Folder structure
 
 ```
@@ -77,6 +79,8 @@ Copyright (c) Meta Platforms, Inc. and affiliates.
 
 モデルは Meta の [Demucs](https://github.com/facebookresearch/demucs) 4.1.0 学習済みモデル `htdemucs` を Core ML に変換したもので、音源を **drums、bass、other、vocals** の4つのソースに分離します。
 
+> 大きなファイル(`*.zip`、`weights/*.bin`)は [Git LFS](https://git-lfs.com) で管理しています。クローンする前に Git LFS をインストールしてください(`brew install git-lfs && git lfs install`)。
+
 ### フォルダ構成
 
 ```
@@ -143,6 +147,8 @@ Copyright (c) Meta Platforms, Inc. and affiliates.
 Pine Player Pro의 **AI Vocal**(음원 분리) 기능에서 쓰는 Core ML 모델과 배포 파일을 보관하는 저장소입니다.
 
 모델은 Meta의 [Demucs](https://github.com/facebookresearch/demucs) 4.1.0 사전 학습 모델 `htdemucs`를 Core ML로 변환한 것으로, 음원을 **drums, bass, other, vocals** 네 가지 소스로 분리합니다.
+
+> 큰 파일(`*.zip`, `weights/*.bin`)은 [Git LFS](https://git-lfs.com)로 관리합니다. 클론하기 전에 Git LFS를 설치하세요 (`brew install git-lfs && git lfs install`).
 
 ### 폴더 구성
 
