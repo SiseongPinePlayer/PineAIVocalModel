@@ -1,0 +1,103 @@
+[
+  {
+    "metadataOutputVersion" : "3.0",
+    "shortDescription" : "HTDemucs (htdemucs) body without STFT\/iSTFT. Sources: drums, bass, other, vocals.",
+    "outputSchema" : [
+      {
+        "hasShapeFlexibility" : "0",
+        "isOptional" : "0",
+        "dataType" : "Float16",
+        "formattedType" : "MultiArray (Float16 1 × 4 × 4 × 2048 × 336)",
+        "shortDescription" : "",
+        "shape" : "[1, 4, 4, 2048, 336]",
+        "name" : "spec_out",
+        "type" : "MultiArray"
+      },
+      {
+        "hasShapeFlexibility" : "0",
+        "isOptional" : "0",
+        "dataType" : "Float16",
+        "formattedType" : "MultiArray (Float16 1 × 4 × 2 × 343980)",
+        "shortDescription" : "",
+        "shape" : "[1, 4, 2, 343980]",
+        "name" : "wave_out",
+        "type" : "MultiArray"
+      }
+    ],
+    "storagePrecision" : "Float16",
+    "modelParameters" : [
+
+    ],
+    "specificationVersion" : 8,
+    "mlProgramOperationTypeHistogram" : {
+      "Ios17.square" : 76,
+      "Ios17.reshape" : 262,
+      "Ios16.reduceMean" : 152,
+      "Ios16.softmax" : 10,
+      "Ios17.matmul" : 20,
+      "Ios17.transpose" : 112,
+      "Split" : 48,
+      "Ios17.expandDims" : 14,
+      "Ios17.convTranspose" : 8,
+      "Ios17.add" : 215,
+      "Ios16.sigmoid" : 48,
+      "Ios17.sliceByIndex" : 34,
+      "Ios17.squeeze" : 10,
+      "Pad" : 3,
+      "Ios17.layerNorm" : 26,
+      "Ios17.sqrt" : 76,
+      "Ios17.sub" : 76,
+      "Ios17.conv" : 92,
+      "Ios16.gelu" : 56,
+      "Ios17.realDiv" : 76,
+      "Ios17.linear" : 44,
+      "Ios17.mul" : 186
+    },
+    "computePrecision" : "Mixed (Float16, Int32)",
+    "isUpdatable" : "0",
+    "stateSchema" : [
+
+    ],
+    "availability" : {
+      "macOS" : "14.0",
+      "tvOS" : "17.0",
+      "visionOS" : "1.0",
+      "watchOS" : "10.0",
+      "iOS" : "17.0",
+      "macCatalyst" : "17.0"
+    },
+    "modelType" : {
+      "name" : "MLModelType_mlProgram"
+    },
+    "inputSchema" : [
+      {
+        "hasShapeFlexibility" : "0",
+        "isOptional" : "0",
+        "dataType" : "Float16",
+        "formattedType" : "MultiArray (Float16 1 × 2 × 343980)",
+        "shortDescription" : "",
+        "shape" : "[1, 2, 343980]",
+        "name" : "mix",
+        "type" : "MultiArray"
+      },
+      {
+        "hasShapeFlexibility" : "0",
+        "isOptional" : "0",
+        "dataType" : "Float16",
+        "formattedType" : "MultiArray (Float16 1 × 4 × 2048 × 336)",
+        "shortDescription" : "",
+        "shape" : "[1, 4, 2048, 336]",
+        "name" : "spec",
+        "type" : "MultiArray"
+      }
+    ],
+    "userDefinedMetadata" : {
+      "com.github.apple.coremltools.conversion_date" : "2026-12-17",
+      "com.github.apple.coremltools.source" : "torch==2.7.0",
+      "com.github.apple.coremltools.version" : "9.0",
+      "com.github.apple.coremltools.source_dialect" : "TorchScript"
+    },
+    "generatedClassName" : "HTDemucs_float16",
+    "method" : "predict"
+  }
+]

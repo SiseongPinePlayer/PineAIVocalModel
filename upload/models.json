@@ -1,0 +1,20 @@
+{
+  "format": 1,
+  "updated": "2026-12-18",
+  "models": [
+    {
+      "id": "htdemucs",
+      "name": "AI Vocal (HTDemucs)",
+      "version": "1.0",
+      "file": "HTDemucs-1.0.zip",
+      "size": 79061920,
+      "sha256": "11ee6c86464f52d3b80918d4c0f6adba4e306bb25fb2711f7964ac06f088af66",
+      "installedSize": 105328640,
+      "installAs": "HTDemucs.mlmodelc",
+      "minMacOS": "14.0",
+      "requiresAppleSilicon": true,
+      "minAppVersion": "3.1.0",
+      "license": "MIT (Demucs, Meta Platforms, Inc.)"
+    }
+  ]
+}
